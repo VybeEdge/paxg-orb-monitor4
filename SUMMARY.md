@@ -1,5 +1,5 @@
 # PAXGUSD ORB - live forward-test summary
-Last updated: 2026-11-30 23:17:51 UTC
+Last updated: 2026-12-01 11:56:38 UTC
 **Walk-forward validated on PAXGUSD's own 7+ month history (70/30 train/test split): trend-following breakout entry with a chandelier trailing stop, up to 3 trades open at once. A holding-time-tiered trading cost is deducted from every trade at close (not a toggle) - 9% under 2h, 15% 2-8h, 25% 8h+, of the dollar amount risked - train +24.6% CAGR, test +39.7% CAGR, both net of that cost (max drawdown -17% to -27%, higher than a single-trade design since concurrent trades on the same instrument are correlated, not diversified). Paper trading only, no real money involved. Checked on a schedule (see workflow) - notification lag applies.**
 
 **Tax note:** figures below are PRE-TAX. PAXGUSD here is a futures contract, not a spot crypto buy/sell, so per Delta Exchange's own guidance the flat 30% VDA tax + 1% TDS does NOT apply - F&O profit is taxed as regular income at your own income-tax slab rate instead, paid separately (via ITR), not deducted per trade. Not tax advice - consult a CA for your actual liability.
@@ -11,17 +11,17 @@ Last updated: 2026-11-30 23:17:51 UTC
 - Follow-through rate: 69.2%
 
 ## Trades (paper)
-- Total: 59  |  Wins: 22  |  Losses: 37
-- Win rate: 37.3%
-- Total R: 28.12  |  Avg R/trade: 0.477
+- Total: 60  |  Wins: 22  |  Losses: 38
+- Win rate: 36.7%
+- Total R: 27.12  |  Avg R/trade: 0.452
 - Trades WITH a prior alert: 9, win rate 0.0%
-- Trades WITHOUT a prior alert: 50, win rate 44.0%
+- Trades WITHOUT a prior alert: 51, win rate 43.1%
 
 ## Simulated account balances (1% risk per trade, compounding)
 Gross = same trades, as if no cut were ever charged. Net = what actually happened, cut deducted every close - the real number.
 
 | Starting balance | Gross balance | Gross return | Net balance | Net return | Max drawdown | Trades | Win rate |
 |---|---|---|---|---|---|---|---|
-| $100 | $130.96 | +30.96% | $115.02 | +15.02% | -11.68% | 59 | 37.3% |
-| $1,000 | $1,309.58 | +30.96% | $1,150.15 | +15.02% | -11.68% | 59 | 37.3% |
-| $10,000 | $13,095.76 | +30.96% | $11,501.51 | +15.02% | -11.68% | 59 | 37.3% |
+| $100 | $129.65 | +29.65% | $113.58 | +13.58% | -12.78% | 60 | 36.7% |
+| $1,000 | $1,296.48 | +29.65% | $1,135.77 | +13.58% | -12.78% | 60 | 36.7% |
+| $10,000 | $12,964.80 | +29.65% | $11,357.75 | +13.58% | -12.78% | 60 | 36.7% |
