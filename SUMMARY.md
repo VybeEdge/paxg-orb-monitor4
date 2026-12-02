@@ -1,27 +1,27 @@
 # PAXGUSD ORB - live forward-test summary
-Last updated: 2026-12-01 11:56:38 UTC
+Last updated: 2026-12-02 10:35:24 UTC
 **Walk-forward validated on PAXGUSD's own 7+ month history (70/30 train/test split): trend-following breakout entry with a chandelier trailing stop, up to 3 trades open at once. A holding-time-tiered trading cost is deducted from every trade at close (not a toggle) - 9% under 2h, 15% 2-8h, 25% 8h+, of the dollar amount risked - train +24.6% CAGR, test +39.7% CAGR, both net of that cost (max drawdown -17% to -27%, higher than a single-trade design since concurrent trades on the same instrument are correlated, not diversified). Paper trading only, no real money involved. Checked on a schedule (see workflow) - notification lag applies.**
 
 **Tax note:** figures below are PRE-TAX. PAXGUSD here is a futures contract, not a spot crypto buy/sell, so per Delta Exchange's own guidance the flat 30% VDA tax + 1% TDS does NOT apply - F&O profit is taxed as regular income at your own income-tax slab rate instead, paid separately (via ITR), not deducted per trade. Not tax advice - consult a CA for your actual liability.
 
 **Margin note:** each trade's position size (notional) averages ~89% of balance - that's the leveraged position's full value, not capital locked up. At ~10-20x leverage (Delta supports up to 100x on PAXGUSD), actual MARGIN locked per trade is only ~4-9% of balance, even with 3 trades open at once (~13-27% worst case) - set your leverage in that range on Delta when copying these paper trades to keep margin usage sane.
 ## Early-warning indicator accuracy
-- Alerts fired: 13
-- Resolved so far: 13 (followed by real breakout: 9, not followed: 4)
-- Follow-through rate: 69.2%
+- Alerts fired: 15
+- Resolved so far: 15 (followed by real breakout: 10, not followed: 5)
+- Follow-through rate: 66.7%
 
 ## Trades (paper)
-- Total: 60  |  Wins: 22  |  Losses: 38
-- Win rate: 36.7%
-- Total R: 27.12  |  Avg R/trade: 0.452
+- Total: 63  |  Wins: 22  |  Losses: 41
+- Win rate: 34.9%
+- Total R: 24.12  |  Avg R/trade: 0.383
 - Trades WITH a prior alert: 9, win rate 0.0%
-- Trades WITHOUT a prior alert: 51, win rate 43.1%
+- Trades WITHOUT a prior alert: 54, win rate 40.7%
 
 ## Simulated account balances (1% risk per trade, compounding)
 Gross = same trades, as if no cut were ever charged. Net = what actually happened, cut deducted every close - the real number.
 
 | Starting balance | Gross balance | Gross return | Net balance | Net return | Max drawdown | Trades | Win rate |
 |---|---|---|---|---|---|---|---|
-| $100 | $129.65 | +29.65% | $113.58 | +13.58% | -12.78% | 60 | 36.7% |
-| $1,000 | $1,296.48 | +29.65% | $1,135.77 | +13.58% | -12.78% | 60 | 36.7% |
-| $10,000 | $12,964.80 | +29.65% | $11,357.75 | +13.58% | -12.78% | 60 | 36.7% |
+| $100 | $125.80 | +25.80% | $109.48 | +9.48% | -15.93% | 63 | 34.9% |
+| $1,000 | $1,257.97 | +25.80% | $1,094.82 | +9.48% | -15.93% | 63 | 34.9% |
+| $10,000 | $12,579.74 | +25.80% | $10,948.21 | +9.48% | -15.93% | 63 | 34.9% |
