@@ -586,3 +586,14 @@
 [2026-12-02 10:35:23 UTC] >>> SELL SIGNAL  entry~3579.90  initial stop 3643.05  (1h ATR 18.04, trailing - no fixed target, had_alert=False, trade #1 today)
 [2026-12-02 10:35:23 UTC] Session 124735 range set: 3580.80-3590.30 (ATR15 10.19285714285713, EMA100(1h) 3622.589055650147) -> active
 [2026-12-02 10:35:24 UTC] Session 124736 range set: 3605.60-3612.30 (ATR15 7.592857142857189, EMA100(1h) 3621.2976708172914) -> active
+[2026-12-03 12:51:40 UTC] Session 124737 range set: 3625.30-3630.20 (ATR15 4.879285714285678, EMA100(1h) 3621.54646684308) -> active
+[2026-12-03 12:51:40 UTC] PAPER TRADE CLOSED  SELL entry 3579.90 -> exit 3643.05  result=SL  R=-1.00  (had_alert=False, held 12.8h -> 25% cut, est. fee $0.2737 on the $100 tier)
+[2026-12-03 12:51:40 UTC] >>> BUY SIGNAL  entry~3649.60  initial stop 3588.81  (1h ATR 17.37, trailing - no fixed target, had_alert=False, trade #2 today)
+[2026-12-03 12:51:40 UTC] PAPER TRADE CLOSED  SELL entry 3591.40 -> exit 3659.45  result=SL  R=-1.00  (had_alert=True, held 19.7h -> 25% cut, est. fee $0.2703 on the $100 tier)
+[2026-12-03 12:51:40 UTC] >>> BUY SIGNAL  entry~3659.60  initial stop 3598.81  (1h ATR 17.37, trailing - no fixed target, had_alert=False, trade #3 today)
+[2026-12-03 12:51:41 UTC] Session 124738 range set: 3636.70-3642.80 (ATR15 12.68357142857144, EMA100(1h) 3623.26024733985) -> active
+[2026-12-03 12:51:41 UTC] Session 124739 range set: 3653.30-3657.90 (ATR15 5.600000000000007, EMA100(1h) 3625.2680678623515) -> active
+[2026-12-03 12:51:41 UTC] Session 124740 range set: 3627.70-3636.40 (ATR15 4.39285714285724, EMA100(1h) 3626.4951465994495) -> active
+[2026-12-03 12:51:42 UTC] Session 124741 range set: 3653.20-3659.30 (ATR15 11.203571428571454, EMA100(1h) 3628.5971779408396) -> active
+[2026-12-03 12:51:42 UTC] Session 124742 range set: 3645.80-3653.40 (ATR15 11.021428571428649, EMA100(1h) 3630.2535208596955) -> active
+[2026-12-03 12:51:42 UTC] Session 124743 range set: 3712.10-3729.00 (ATR15 14.373571428571397, EMA100(1h) 3637.168909274559) -> active
