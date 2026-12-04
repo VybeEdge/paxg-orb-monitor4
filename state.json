@@ -1,5 +1,5 @@
 {
-  "last_bar_time": 1796403840,
+  "last_bar_time": 1796428260,
   "open_trades": [
     {
       "side": 1,
@@ -8,7 +8,7 @@
       "stop": 3588.8125,
       "stop_dist": 60.7874999999999,
       "atr1h": 17.367857142857115,
-      "mfe": 3766.3,
+      "mfe": 3779.2,
       "tp": null,
       "entry_time": "2026-12-02T13:35:00Z",
       "entry_ts": 1796218500,
@@ -21,7 +21,7 @@
       "stop": 3598.8125,
       "stop_dist": 60.7874999999999,
       "atr1h": 17.367857142857115,
-      "mfe": 3766.3,
+      "mfe": 3779.2,
       "tp": null,
       "entry_time": "2026-12-02T13:39:00Z",
       "entry_ts": 1796218740,
@@ -34,7 +34,7 @@
       "stop": 3647.8999999999996,
       "stop_dist": 86.79999999999995,
       "atr1h": 24.799999999999986,
-      "mfe": 3747.1,
+      "mfe": 3779.2,
       "tp": null,
       "entry_time": "2026-12-04T16:47:00Z",
       "entry_ts": 1796402820,
@@ -86,17 +86,17 @@
   "wins_without_alert": 23,
   "day": "2026-12-04",
   "trades_today": 2,
-  "session": 124750,
-  "range_high": 3733.54,
-  "range_low": 3710.0,
-  "day_atr": 19.984999999999996,
-  "session_ema": 3658.5398618108516,
+  "session": 124751,
+  "range_high": 3762.83,
+  "range_low": 3755.9,
+  "day_atr": 9.460000000000036,
+  "session_ema": 3665.6610794886774,
   "range_ok": true,
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3744.2,
-    3745.3,
-    3743.0
+    3753.0,
+    3753.3,
+    3753.3
   ]
 }
