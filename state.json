@@ -1,5 +1,5 @@
 {
-  "last_bar_time": 1797450060,
+  "last_bar_time": 1797469560,
   "open_trades": [
     {
       "side": 1,
@@ -29,74 +29,74 @@
     },
     {
       "side": -1,
-      "entry": 3599.7,
-      "init_stop": 3656.3274999999994,
-      "stop": 3656.3274999999994,
-      "stop_dist": 56.62749999999971,
-      "atr1h": 16.179285714285633,
-      "mfe": 3599.7,
+      "entry": 3642.4,
+      "init_stop": 3698.2799999999997,
+      "stop": 3698.2799999999997,
+      "stop_dist": 55.87999999999954,
+      "atr1h": 15.965714285714155,
+      "mfe": 3637.3,
       "tp": null,
-      "entry_time": "2026-12-16T16:36:00Z",
-      "entry_ts": 1797438960,
-      "had_alert": false
+      "entry_time": "2026-12-17T00:50:00Z",
+      "entry_ts": 1797468600,
+      "had_alert": true
     }
   ],
   "tiers": {
     "100": {
-      "balance": 104.32670439445154,
+      "balance": 103.12694729391535,
       "peak": 130.22095473760442,
-      "max_dd_pct": -19.884856776952574,
-      "trades": 70,
+      "max_dd_pct": -20.806180924017617,
+      "trades": 71,
       "wins": 23,
-      "losses": 47,
-      "fees": 18.379040714289157,
-      "gross_balance": 122.00223926056442
+      "losses": 48,
+      "fees": 18.535530770880836,
+      "gross_balance": 120.78221686795878
     },
     "1000": {
-      "balance": 1043.2670439445153,
+      "balance": 1031.2694729391535,
       "peak": 1302.2095473760442,
-      "max_dd_pct": -19.88485677695258,
-      "trades": 70,
+      "max_dd_pct": -20.806180924017617,
+      "trades": 71,
       "wins": 23,
-      "losses": 47,
-      "fees": 183.79040714289164,
-      "gross_balance": 1220.0223926056449
+      "losses": 48,
+      "fees": 185.35530770880843,
+      "gross_balance": 1207.8221686795885
     },
     "10000": {
-      "balance": 10432.670439445144,
+      "balance": 10312.694729391525,
       "peak": 13022.095473760433,
-      "max_dd_pct": -19.884856776952596,
-      "trades": 70,
+      "max_dd_pct": -20.806180924017642,
+      "trades": 71,
       "wins": 23,
-      "losses": 47,
-      "fees": 1837.9040714289156,
-      "gross_balance": 12200.223926056458
+      "losses": 48,
+      "fees": 1853.5530770880832,
+      "gross_balance": 12078.221686795894
     }
   },
-  "alerts_total": 16,
-  "alerts_followed": 11,
+  "alerts_total": 18,
+  "alerts_followed": 12,
   "alerts_not_followed": 5,
-  "trades_total": 70,
+  "trades_total": 71,
   "trades_wins": 23,
-  "trades_losses": 47,
-  "sum_R": 21.126642470298393,
+  "trades_losses": 48,
+  "sum_R": 20.126642470298396,
   "trades_with_alert": 11,
   "wins_with_alert": 0,
-  "trades_without_alert": 59,
+  "trades_without_alert": 60,
   "wins_without_alert": 23,
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "trades_today": 1,
-  "session": 124822,
-  "range_high": 3615.7,
-  "range_low": 3603.0,
-  "day_atr": 12.212857142857047,
-  "session_ema": 3677.5504496043177,
+  "session": 124824,
+  "range_high": 3650.1,
+  "range_low": 3642.8,
+  "day_atr": 5.529285714285671,
+  "session_ema": 3671.2190164879785,
   "range_ok": true,
-  "alerted_up": false,
+  "alerted_up": true,
   "alerted_dn": false,
   "closes_before": [
-    3626.0,
-    3626.4,
-    3625.6
+    3651.6,
+    3654.1,
+    3652.2
   ]
 }
