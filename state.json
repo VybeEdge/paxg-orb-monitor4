@@ -1,5 +1,5 @@
 {
-  "last_bar_time": 1797712560,
+  "last_bar_time": 1797723060,
   "open_trades": [
     {
       "side": 1,
@@ -95,8 +95,8 @@
   "alerted_up": false,
   "alerted_dn": false,
   "closes_before": [
-    3635.3,
-    3635.3,
-    3635.3
+    3635.8,
+    3635.8,
+    3635.8
   ]
 }
